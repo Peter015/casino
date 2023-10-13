@@ -1,0 +1,5 @@
+#include "card-golf/Item.cpp"
+#include "House/LCG.cpp"
+#include "card-golf/Golf.cpp"
+#include "player/Player.cpp"
+#include "House/Josino.hpp"
